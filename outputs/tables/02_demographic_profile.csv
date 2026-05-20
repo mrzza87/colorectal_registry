@@ -1,0 +1,12 @@
+variable,level,n,pct
+Broad age group,<50 years,13870,12.75
+Broad age group,50-64 years,35406,32.55
+Broad age group,65-79 years,38928,35.79
+Broad age group,80+ years,20555,18.9
+Sex,Male,57705,53.06
+Sex,Female,51054,46.94
+Race,White,83070,76.38
+Race,Black,12801,11.77
+Race,Asian or Pacific Islander,10248,9.42
+Race,Unknown,1538,1.41
+Race,American Indian/Alaska Native,1102,1.01

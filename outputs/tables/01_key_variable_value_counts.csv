@@ -1,0 +1,471 @@
+variable,value,n,pct
+age_group,65-69 years,14255,13.11
+age_group,70-74 years,13540,12.45
+age_group,60-64 years,13506,12.42
+age_group,55-59 years,11340,10.43
+age_group,75-79 years,11133,10.24
+age_group,50-54 years,10560,9.71
+age_group,80-84 years,9343,8.59
+age_group,85-89 years,6864,6.31
+age_group,45-49 years,5936,5.46
+age_group,90+ years,4348,4.0
+age_group,40-44 years,3486,3.21
+age_group,35-39 years,2135,1.96
+age_group,30-34 years,1257,1.16
+age_group,25-29 years,682,0.63
+age_group,20-24 years,374,0.34
+sex,Male,57705,53.06
+sex,Female,51054,46.94
+diagnosis_year,2019,37795,34.75
+diagnosis_year,2018,36912,33.94
+diagnosis_year,2020,34052,31.31
+site_recode,Rectum,26280,24.16
+site_recode,Sigmoid Colon,19469,17.9
+site_recode,Cecum,14774,13.58
+site_recode,Ascending Colon,13918,12.8
+site_recode,Rectosigmoid Junction,7195,6.62
+site_recode,Transverse Colon,7077,6.51
+site_recode,"Large Intestine, NOS",5764,5.3
+site_recode,Appendix,4622,4.25
+site_recode,Descending Colon,4330,3.98
+site_recode,Hepatic Flexure,3259,3.0
+site_recode,Splenic Flexure,2071,1.9
+primary_site,"C20.9-Rectum, NOS",26280,24.16
+primary_site,C18.7-Sigmoid colon,19469,17.9
+primary_site,C18.0-Cecum,14774,13.58
+primary_site,C18.2-Ascending colon,13918,12.8
+primary_site,C19.9-Rectosigmoid junction,7195,6.62
+primary_site,C18.4-Transverse colon,7077,6.51
+primary_site,"C18.9-Colon, NOS",4636,4.26
+primary_site,C18.1-Appendix,4622,4.25
+primary_site,C18.6-Descending colon,4330,3.98
+primary_site,C18.3-Hepatic flexure of colon,3259,3.0
+primary_site,C18.5-Splenic flexure of colon,2071,1.9
+primary_site,C18.8-Overlapping lesion of colon,1043,0.96
+primary_site,"C26.0-Intestinal tract, NOS",85,0.08
+histology,8140,87293,80.26
+histology,8240,5399,4.96
+histology,8480,5248,4.83
+histology,8000,3606,3.32
+histology,8010,2001,1.84
+histology,8490,837,0.77
+histology,8246,796,0.73
+histology,8070,680,0.63
+histology,8243,486,0.45
+histology,8263,286,0.26
+histology,8510,266,0.24
+histology,8244,253,0.23
+histology,8249,211,0.19
+histology,8481,175,0.16
+histology,8041,162,0.15
+histology,8936,144,0.13
+histology,8210,123,0.11
+histology,8013,119,0.11
+histology,8255,96,0.09
+histology,8574,58,0.05
+histology,8720,56,0.05
+histology,8020,46,0.04
+histology,8072,43,0.04
+histology,8560,40,0.04
+histology,8890,39,0.04
+histology,8071,36,0.03
+histology,8261,27,0.02
+histology,8265,25,0.02
+histology,8083,22,0.02
+histology,8211,16,0.01
+histology,8220,13,0.01
+histology,8800,11,0.01
+histology,8046,9,0.01
+histology,8033,9,0.01
+histology,8858,7,0.01
+histology,8245,6,0.01
+histology,8144,6,0.01
+histology,8045,6,0.01
+histology,8123,6,0.01
+histology,8801,6,0.01
+behavior,Malignant,108759,100.0
+grade,Site-specific grade system category (2),58590,53.87
+grade,Grade cannot be assessed; Unknown,21672,19.93
+grade,Site-specific grade system category (3),13550,12.46
+grade,Site-specific grade system category (1),13477,12.39
+grade,Well differentiated,975,0.9
+grade,Site-specific grade system category (4),335,0.31
+grade,Low grade,49,0.05
+grade,Moderately differentiated,47,0.04
+grade,High grade,32,0.03
+grade,Poorly differentiated,16,0.01
+grade,Undifferentiated and anaplastic,16,0.01
+t_stage,T3,40003,36.78
+t_stage,TX,18070,16.61
+t_stage,T1,16797,15.44
+t_stage,T2,10647,9.79
+t_stage,T4a,9038,8.31
+t_stage,T4b,7762,7.14
+t_stage,Tis,3175,2.92
+t_stage,T1a,1584,1.46
+t_stage,88,1038,0.95
+t_stage,T0,237,0.22
+t_stage,T1b,202,0.19
+t_stage,T4,183,0.17
+t_stage,T2b,8,0.01
+t_stage,T2a,7,0.01
+t_stage,Tis(LAMN),7,0.01
+t_stage,T4c,1,0.0
+n_stage,N0,57520,52.89
+n_stage,NX,19134,17.59
+n_stage,N1a,7769,7.14
+n_stage,N1b,7611,7.0
+n_stage,N2a,4958,4.56
+n_stage,N2b,4878,4.49
+n_stage,N1,3437,3.16
+n_stage,N1c,2242,2.06
+n_stage,88,1038,0.95
+n_stage,N2,172,0.16
+m_stage,M0,84355,77.56
+m_stage,M1a,10100,9.29
+m_stage,M1b,5856,5.38
+m_stage,M1c,4534,4.17
+m_stage,M1,2876,2.64
+m_stage,88,1038,0.95
+nodes_examined,0,37678,34.64
+nodes_examined,15,4456,4.1
+nodes_examined,14,4371,4.02
+nodes_examined,16,4178,3.84
+nodes_examined,12,4074,3.75
+nodes_examined,13,4057,3.73
+nodes_examined,17,3742,3.44
+nodes_examined,18,3618,3.33
+nodes_examined,19,3171,2.92
+nodes_examined,20,3043,2.8
+nodes_examined,21,2675,2.46
+nodes_examined,99,2501,2.3
+nodes_examined,22,2314,2.13
+nodes_examined,23,2272,2.09
+nodes_examined,24,1939,1.78
+nodes_examined,25,1759,1.62
+nodes_examined,26,1538,1.41
+nodes_examined,27,1459,1.34
+nodes_examined,28,1250,1.15
+nodes_examined,11,1115,1.03
+nodes_examined,29,1098,1.01
+nodes_examined,10,1079,0.99
+nodes_examined,30,1050,0.97
+nodes_examined,31,890,0.82
+nodes_examined,32,882,0.81
+nodes_examined,9,837,0.77
+nodes_examined,8,764,0.7
+nodes_examined,33,711,0.65
+nodes_examined,7,644,0.59
+nodes_examined,34,640,0.59
+nodes_examined,35,603,0.55
+nodes_examined,6,593,0.55
+nodes_examined,36,542,0.5
+nodes_examined,5,475,0.44
+nodes_examined,37,465,0.43
+nodes_examined,38,439,0.4
+nodes_examined,4,403,0.37
+nodes_examined,1,402,0.37
+nodes_examined,39,372,0.34
+nodes_examined,40,365,0.34
+nodes_positive,0,42420,39.0
+nodes_positive,98,37678,34.64
+nodes_positive,1,7821,7.19
+nodes_positive,2,4745,4.36
+nodes_positive,3,3082,2.83
+nodes_positive,99,2518,2.32
+nodes_positive,4,2232,2.05
+nodes_positive,5,1715,1.58
+nodes_positive,6,1216,1.12
+nodes_positive,7,1035,0.95
+nodes_positive,8,763,0.7
+nodes_positive,9,598,0.55
+nodes_positive,10,545,0.5
+nodes_positive,11,374,0.34
+nodes_positive,12,352,0.32
+nodes_positive,13,269,0.25
+nodes_positive,14,226,0.21
+nodes_positive,15,169,0.16
+nodes_positive,16,129,0.12
+nodes_positive,17,119,0.11
+nodes_positive,95,104,0.1
+nodes_positive,18,92,0.08
+nodes_positive,97,82,0.08
+nodes_positive,19,69,0.06
+nodes_positive,20,64,0.06
+nodes_positive,22,63,0.06
+nodes_positive,21,43,0.04
+nodes_positive,23,30,0.03
+nodes_positive,24,27,0.02
+nodes_positive,25,25,0.02
+nodes_positive,27,19,0.02
+nodes_positive,26,17,0.02
+nodes_positive,30,15,0.01
+nodes_positive,28,14,0.01
+nodes_positive,32,13,0.01
+nodes_positive,33,12,0.01
+nodes_positive,29,11,0.01
+nodes_positive,31,10,0.01
+nodes_positive,37,4,0.0
+nodes_positive,42,4,0.0
+mets_liver,No,88619,81.48
+mets_liver,Yes,16296,14.98
+mets_liver,Unknown,3844,3.53
+mets_lung,No,98544,90.61
+mets_lung,Yes,6072,5.58
+mets_lung,Unknown,4143,3.81
+surgery_primary_site,30,31892,29.32
+surgery_primary_site,40,30617,28.15
+surgery_primary_site,0,25236,23.2
+surgery_primary_site,26,4358,4.01
+surgery_primary_site,50,3551,3.27
+surgery_primary_site,41,2656,2.44
+surgery_primary_site,99,1884,1.73
+surgery_primary_site,28,1871,1.72
+surgery_primary_site,27,1559,1.43
+surgery_primary_site,32,1237,1.14
+surgery_primary_site,70,741,0.68
+surgery_primary_site,20,583,0.54
+surgery_primary_site,22,539,0.5
+surgery_primary_site,90,478,0.44
+surgery_primary_site,60,460,0.42
+surgery_primary_site,51,265,0.24
+surgery_primary_site,31,243,0.22
+surgery_primary_site,80,229,0.21
+surgery_primary_site,29,156,0.14
+surgery_primary_site,61,45,0.04
+surgery_primary_site,55,37,0.03
+surgery_primary_site,23,32,0.03
+surgery_primary_site,65,19,0.02
+surgery_primary_site,24,15,0.01
+surgery_primary_site,12,13,0.01
+surgery_primary_site,66,11,0.01
+surgery_primary_site,25,10,0.01
+surgery_primary_site,10,8,0.01
+surgery_primary_site,21,6,0.01
+surgery_primary_site,56,4,0.0
+surgery_primary_site,57,2,0.0
+surgery_primary_site,14,1,0.0
+surgery_primary_site,13,1,0.0
+radiation,None/Unknown,92910,85.43
+radiation,Beam radiation,14366,13.21
+radiation,Refused (1988+),900,0.83
+radiation,"Recommended, unknown if administered",312,0.29
+radiation,Radioisotopes (1988+),137,0.13
+radiation,"Radiation, NOS  method or source not specified",78,0.07
+radiation,Radioactive implants (includes brachytherapy) (1988+),36,0.03
+radiation,Combination of beam with implants or isotopes,20,0.02
+chemotherapy,No/Unknown,65398,60.13
+chemotherapy,Yes,43361,39.87
+survival_months_flag,Complete dates are available and there are more than 0 days of survival,105267,96.79
+survival_months_flag,Not calculated because a Death Certificate Only or Autopsy Only case,1482,1.36
+survival_months_flag,Incomplete dates are available and there cannot be zero days of follow-up,1451,1.33
+survival_months_flag,Complete dates are available and there are 0 days of survival,477,0.44
+survival_months_flag,Incomplete dates are available and there could be zero days of follow-up,82,0.08
+vital_status,Alive,62147,57.14
+vital_status,Dead,46612,42.86
+seer_cause_specific_death,Alive or dead of other cause,74134,68.16
+seer_cause_specific_death,Dead (attributable to this cancer dx),33889,31.16
+seer_cause_specific_death,Dead (missing/unknown COD),736,0.68
+sequence_number,One primary only,79056,72.69
+sequence_number,2nd of 2 or more primaries,16933,15.57
+sequence_number,1st of 2 or more primaries,8425,7.75
+sequence_number,3rd of 3 or more primaries,3389,3.12
+sequence_number,4th of 4 or more primaries,725,0.67
+sequence_number,5th of 5 or more primaries,169,0.16
+sequence_number,6th of 6 or more primaries,42,0.04
+sequence_number,7th of 7 or more primaries,9,0.01
+sequence_number,8th of 8 or more primaries,5,0.0
+sequence_number,11th of 11 or more primaries,2,0.0
+sequence_number,20th of 20 or more primaries,2,0.0
+sequence_number,9th of 9 or more primaries,1,0.0
+sequence_number,12th of 12 or more primaries,1,0.0
+primary_by_international_rules,Yes,105508,97.01
+primary_by_international_rules,No,3251,2.99
+patient_id,36905268,6,0.01
+patient_id,6137427,5,0.0
+patient_id,53812072,4,0.0
+patient_id,46577625,4,0.0
+patient_id,53798582,4,0.0
+patient_id,37241786,4,0.0
+patient_id,49851190,4,0.0
+patient_id,37169535,4,0.0
+patient_id,17452511,4,0.0
+patient_id,11649040,4,0.0
+patient_id,17467546,4,0.0
+patient_id,25509359,4,0.0
+patient_id,23631028,3,0.0
+patient_id,46568585,3,0.0
+patient_id,11646479,3,0.0
+patient_id,36996081,3,0.0
+patient_id,37211871,3,0.0
+patient_id,46606361,3,0.0
+patient_id,59739089,3,0.0
+patient_id,9356580,3,0.0
+patient_id,53932563,3,0.0
+patient_id,37090919,3,0.0
+patient_id,53982133,3,0.0
+patient_id,46540451,3,0.0
+patient_id,53793215,3,0.0
+patient_id,37175845,3,0.0
+patient_id,6065548,3,0.0
+patient_id,26073824,3,0.0
+patient_id,17500503,3,0.0
+patient_id,59071497,3,0.0
+patient_id,6060720,3,0.0
+patient_id,53899666,3,0.0
+patient_id,23615824,3,0.0
+patient_id,37211179,3,0.0
+patient_id,14743112,3,0.0
+patient_id,37387265,3,0.0
+patient_id,49672678,3,0.0
+patient_id,17461749,3,0.0
+patient_id,46533924,3,0.0
+patient_id,49791764,3,0.0
+reporting_source,Hospital inpatient/outpatient or clinic,102259,94.02
+reporting_source,Laboratory only (hospital or private),2108,1.94
+reporting_source,Death certificate only,1437,1.32
+reporting_source,Physicians office/private medical practitioner (LMD),1424,1.31
+reporting_source,Other hospital outpatient unit or surgery center (2006+),943,0.87
+reporting_source,Radiation treatment or medical oncology center (2006+),308,0.28
+reporting_source,Nursing/convalescent home/hospice,235,0.22
+reporting_source,Autopsy only,45,0.04
+marital_status,Married (including common law),54085,49.73
+marital_status,Single (never married),20641,18.98
+marital_status,Widowed,14701,13.52
+marital_status,Divorced,10306,9.48
+marital_status,Unknown,7217,6.64
+marital_status,Separated,1184,1.09
+marital_status,Unmarried or Domestic Partner,625,0.57
+median_household_income,"$85,000 - $89,999",22190,20.4
+median_household_income,"$120,000+",13754,12.65
+median_household_income,"$100,000 - $109,999",10550,9.7
+median_household_income,"$110,000 - $119,999",8179,7.52
+median_household_income,"$65,000 - $69,999",7635,7.02
+median_household_income,"$90,000 - $94,999",6585,6.05
+median_household_income,"$75,000 - $79,999",6200,5.7
+median_household_income,"$95,000 - $99,999",6137,5.64
+median_household_income,"$70,000 - $74,999",5758,5.29
+median_household_income,"$80,000 - $84,999",5499,5.06
+median_household_income,"$60,000 - $64,999",4019,3.7
+median_household_income,"$50,000 - $54,999",4018,3.69
+median_household_income,"$55,000 - $59,999",3780,3.48
+median_household_income,"$45,000 - $49,999",2250,2.07
+median_household_income,"$40,000 - $44,999",1202,1.11
+median_household_income,"< $40,000",990,0.91
+median_household_income,Unknown/missing/no match/Not 1990-2024,13,0.01
+rural_urban_code,Counties in metropolitan areas ge 1 million pop,65603,60.32
+rural_urban_code,"Counties in metropolitan areas of 250,000 to 1 million pop",21071,19.37
+rural_urban_code,Nonmetropolitan counties adjacent to a metropolitan area,8469,7.79
+rural_urban_code,Counties in metropolitan areas of lt 250 thousand pop,7914,7.28
+rural_urban_code,Nonmetropolitan counties not adjacent to a metropolitan area,5450,5.01
+rural_urban_code,Unknown/missing/no match (Alaska or Hawaii - Entire State),239,0.22
+rural_urban_code,Unknown/missing/no match/Not 1990-2024,13,0.01
+diagnostic_confirmation,Positive histology,104308,95.91
+diagnostic_confirmation,Unknown,2122,1.95
+diagnostic_confirmation,Radiography without microscopic confirm,1596,1.47
+diagnostic_confirmation,Clinical diagnosis only,389,0.36
+diagnostic_confirmation,"Positive exfoliative cytology, no positive histology",239,0.22
+diagnostic_confirmation,Direct visualization without microscopic confirmation,65,0.06
+diagnostic_confirmation,"Positive microscopic confirm, method not specified",20,0.02
+diagnostic_confirmation,Positive laboratory test/marker study,20,0.02
+stage_group,1,22705,20.88
+stage_group,2A,17774,16.34
+stage_group,3B,15516,14.27
+stage_group,99,12924,11.88
+stage_group,4A,10077,9.27
+stage_group,4B,5682,5.22
+stage_group,3C,5114,4.7
+stage_group,4C,4450,4.09
+stage_group,4,3011,2.77
+stage_group,0,2822,2.59
+stage_group,3A,2712,2.49
+stage_group,2B,2243,2.06
+stage_group,2C,1882,1.73
+stage_group,88,1119,1.03
+stage_group,2,474,0.44
+stage_group,3,254,0.23
+tumor_size,999,25536,23.48
+tumor_size,50,5522,5.08
+tumor_size,40,4872,4.48
+tumor_size,30,3967,3.65
+tumor_size,60,3573,3.29
+tumor_size,45,3107,2.86
+tumor_size,35,2997,2.76
+tumor_size,70,2534,2.33
+tumor_size,55,2384,2.19
+tumor_size,25,2309,2.12
+tumor_size,20,2238,2.06
+tumor_size,80,1957,1.8
+tumor_size,65,1849,1.7
+tumor_size,15,1369,1.26
+tumor_size,100,1285,1.18
+tumor_size,10,1284,1.18
+tumor_size,5,1214,1.12
+tumor_size,75,1177,1.08
+tumor_size,90,1096,1.01
+tumor_size,3,1095,1.01
+tumor_size,42,1049,0.96
+tumor_size,4,991,0.91
+tumor_size,32,971,0.89
+tumor_size,2,932,0.86
+tumor_size,6,828,0.76
+tumor_size,37,806,0.74
+tumor_size,85,804,0.74
+tumor_size,52,792,0.73
+tumor_size,8,773,0.71
+tumor_size,38,755,0.69
+tumor_size,47,734,0.67
+tumor_size,12,729,0.67
+tumor_size,28,722,0.66
+tumor_size,22,713,0.66
+tumor_size,27,696,0.64
+tumor_size,43,693,0.64
+tumor_size,7,674,0.62
+tumor_size,48,649,0.6
+tumor_size,18,589,0.54
+tumor_size,33,581,0.53
+survival_months,0,5299,4.87
+survival_months,1,3288,3.02
+survival_months,38,2489,2.29
+survival_months,2,2453,2.26
+survival_months,36,2330,2.14
+survival_months,39,2285,2.1
+survival_months,41,2272,2.09
+survival_months,50,2102,1.93
+survival_months,37,2089,1.92
+survival_months,46,2080,1.91
+survival_months,40,2079,1.91
+survival_months,47,2041,1.88
+survival_months,52,2035,1.87
+survival_months,42,2034,1.87
+survival_months,54,1960,1.8
+survival_months,48,1937,1.78
+survival_months,51,1932,1.78
+survival_months,56,1904,1.75
+survival_months,53,1885,1.73
+survival_months,55,1859,1.71
+survival_months,45,1856,1.71
+survival_months,3,1852,1.7
+survival_months,49,1822,1.68
+survival_months,58,1808,1.66
+survival_months,57,1780,1.64
+survival_months,62,1743,1.6
+survival_months,59,1717,1.58
+survival_months,64,1711,1.57
+survival_months,68,1624,1.49
+survival_months,61,1604,1.47
+survival_months,70,1591,1.46
+survival_months,66,1586,1.46
+survival_months,65,1569,1.44
+survival_months,67,1565,1.44
+survival_months,43,1538,1.41
+survival_months,4,1508,1.39
+survival_months,60,1507,1.39
+survival_months,Unknown,1482,1.36
+survival_months,69,1467,1.35
+survival_months,63,1452,1.34
+race,White,83070,76.38
+race,Black,12801,11.77
+race,Asian or Pacific Islander,10248,9.42
+race,Unknown,1538,1.41
+race,American Indian/Alaska Native,1102,1.01

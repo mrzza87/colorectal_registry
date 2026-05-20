@@ -1,0 +1,13 @@
+stage_group_simplified,indicator,n_recorded_yes,denominator_non_missing,pct_recorded_yes,missing_or_unknown_n
+Stage 0,Overall death,606,2822,21.47,0
+Stage I,Overall death,4651,22705,20.48,0
+Stage II,Overall death,6324,22373,28.27,0
+Stage III,Overall death,7873,23596,33.37,0
+Stage IV,Overall death,19208,23220,82.72,0
+Unknown/Other,Overall death,7950,14043,56.61,0
+Stage 0,CRC-specific death,193,2822,6.84,0
+Stage I,CRC-specific death,1785,22705,7.86,0
+Stage II,CRC-specific death,3293,22373,14.72,0
+Stage III,CRC-specific death,5507,23596,23.34,0
+Stage IV,CRC-specific death,17169,23220,73.94,0
+Unknown/Other,CRC-specific death,5942,14043,42.31,0

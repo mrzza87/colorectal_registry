@@ -1,0 +1,7 @@
+stage_group_simplified,indicator,n_recorded_yes,denominator_non_missing,pct_recorded_yes,missing_or_unknown_n
+Stage 0,Any recorded metastasis,0,2807,0.0,15
+Stage I,Any recorded metastasis,0,22625,0.0,80
+Stage II,Any recorded metastasis,0,22298,0.0,75
+Stage III,Any recorded metastasis,0,23471,0.0,125
+Stage IV,Any recorded metastasis,23213,23220,99.97,0
+Unknown/Other,Any recorded metastasis,314,9864,3.18,4179

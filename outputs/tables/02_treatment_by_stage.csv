@@ -1,0 +1,19 @@
+stage_group_simplified,indicator,n_recorded_yes,denominator_non_missing,pct_recorded_yes,missing_or_unknown_n
+Stage 0,Surgery recorded,2510,2811,89.29,11
+Stage I,Surgery recorded,20895,22686,92.11,19
+Stage II,Surgery recorded,20933,22365,93.6,8
+Stage III,Surgery recorded,23485,23594,99.54,2
+Stage IV,Surgery recorded,9816,23175,42.36,45
+Unknown/Other,Surgery recorded,4000,12244,32.67,1799
+Stage 0,Radiation recorded,48,2810,1.71,12
+Stage I,Radiation recorded,1365,22559,6.05,146
+Stage II,Radiation recorded,3015,22133,13.62,240
+Stage III,Radiation recorded,4958,23360,21.22,236
+Stage IV,Radiation recorded,2725,22918,11.89,302
+Unknown/Other,Radiation recorded,2526,13767,18.35,276
+Stage 0,Chemotherapy recorded,87,2822,3.08,0
+Stage I,Chemotherapy recorded,1664,22705,7.33,0
+Stage II,Chemotherapy recorded,6219,22373,27.8,0
+Stage III,Chemotherapy recorded,17055,23596,72.28,0
+Stage IV,Chemotherapy recorded,15016,23220,64.67,0
+Unknown/Other,Chemotherapy recorded,3320,14043,23.64,0

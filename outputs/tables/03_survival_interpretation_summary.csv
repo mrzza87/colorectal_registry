@@ -1,0 +1,11 @@
+finding_area,summary_value,unit,interpretation_note
+Overall survival at 36 months: Stage I,84.3,percent,Kaplan-Meier estimate using all-cause mortality as the event.
+Overall survival at 36 months: Stage II,78.0,percent,Kaplan-Meier estimate using all-cause mortality as the event.
+Overall survival at 36 months: Stage III,74.3,percent,Kaplan-Meier estimate using all-cause mortality as the event.
+Overall survival at 36 months: Stage IV,23.6,percent,Kaplan-Meier estimate using all-cause mortality as the event.
+CRC-specific survival at 36 months: Stage I,93.2,percent,Cause-specific Kaplan-Meier estimate; non-CRC deaths treated as censored.
+CRC-specific survival at 36 months: Stage II,87.3,percent,Cause-specific Kaplan-Meier estimate; non-CRC deaths treated as censored.
+CRC-specific survival at 36 months: Stage III,81.0,percent,Cause-specific Kaplan-Meier estimate; non-CRC deaths treated as censored.
+CRC-specific survival at 36 months: Stage IV,27.5,percent,Cause-specific Kaplan-Meier estimate; non-CRC deaths treated as censored.
+Adjusted overall survival model: Stage IV versus Stage I,7.73,hazard ratio,95% CI 7.47 to 8.01.
+Overall survival at 36 months: recorded metastasis versus no recorded metastasis,23.5% vs 76.2%,percent,Metastatic presentation is based on M1 disease or recorded liver/lung metastasis.

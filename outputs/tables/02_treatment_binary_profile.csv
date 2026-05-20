@@ -1,0 +1,4 @@
+indicator,n_recorded_yes,denominator_non_missing,pct_recorded_yes,missing_or_unknown_n
+Surgery recorded,81639,106875,76.39,1884
+Radiation recorded,14637,107547,13.61,1212
+Chemotherapy recorded,43361,108759,39.87,0

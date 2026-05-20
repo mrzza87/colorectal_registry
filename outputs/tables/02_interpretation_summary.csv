@@ -1,0 +1,10 @@
+finding_area,summary_value,interpretation_note
+Cohort size,"108,759 case records",This is the analytic case-record cohort exported from Notebook 01.
+Case-level structure,"105,971 unique patient IDs; 2,788 additional case records due to repeated patient IDs","The analysis should be described as case-level, not as unique patients."
+Most common age group,65-79 years,Age is summarised using broad groups created in Notebook 01.
+Most common broad tumour site,Right-sided colon,Broad site groups are derived from primary site labels.
+Stage IV burden,"23,220 Stage IV cases, representing 21.35% of all case records and 24.52% of known-stage records",The first percentage uses all case records; the second excludes Unknown/Other stage.
+Recorded metastatic presentation,"23,527 cases had recorded metastatic presentation, representing 21.63% of all case records and 22.56% among non-missing metastatic records",This combines M1 disease and recorded liver or lung metastasis fields. The first percentage uses all records; the second excludes unknown metastatic status.
+Recorded surgery,"81,639 cases had recorded surgery, representing 76.39% among non-missing surgery records",Surgery code 99 is treated as unknown rather than surgery.
+Recorded chemotherapy,"43,361 cases had recorded chemotherapy, representing 39.87% of all case records",SEER chemotherapy is interpreted as recorded chemotherapy versus No/Unknown.
+CRC-specific mortality,"33,889 CRC-specific deaths, representing 31.16% of all case records",This is a descriptive outcome count; formal survival analysis follows in Notebook 03.

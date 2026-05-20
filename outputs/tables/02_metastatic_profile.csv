@@ -1,0 +1,5 @@
+indicator,n_recorded_yes,denominator_non_missing,pct_recorded_yes,missing_or_unknown_n
+M1 disease recorded,23366,107721,21.69,1038
+Liver metastasis recorded,16296,104915,15.53,3844
+Lung metastasis recorded,6072,104616,5.8,4143
+Any recorded metastasis,23527,104285,22.56,4474

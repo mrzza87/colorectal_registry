@@ -1,0 +1,15 @@
+item,value
+Raw rows,108759
+Raw columns,33
+Processed rows,108759
+Processed columns,51
+Diagnosis years,"2018, 2019, 2020"
+Cases with numeric survival time,107277
+Overall deaths,46612
+CRC-specific deaths,33889
+Stage IV cases,23220
+M1 disease recorded,23366
+Any recorded metastasis,23527
+Surgery recorded,81639
+Radiation recorded,14637
+Chemotherapy recorded,43361

@@ -1,0 +1,5 @@
+model,outcome,n_model_records,n_events,event_rate_pct,covariance,dropped_covariates
+Stage IV presentation,stage_iv_outcome,91894,23220,25.27,cluster-robust by patient_id,None
+Recorded metastatic presentation,metastasis_outcome,104285,23527,22.56,cluster-robust by patient_id,None
+Recorded chemotherapy,chemo_outcome,91894,39954,43.48,cluster-robust by patient_id,None
+Recorded surgery,surgery_outcome,91820,75129,81.82,cluster-robust by patient_id,None

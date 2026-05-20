@@ -1,0 +1,5 @@
+model_cohort,starting_records,outcome,events_before_model_dropna,notes
+Stage IV presentation model,91894,stage_iv_outcome,23220,Known Stage I-IV records only; Stage IV compared with Stage I-III.
+Recorded metastatic presentation model,104285,metastasis_outcome,23527,"Uses available M-stage, liver metastasis and lung metastasis indicators; stage not included as predictor."
+Recorded chemotherapy model,91894,chemo_outcome,39954,Known Stage I-IV records; chemotherapy is recorded Yes versus No/Unknown.
+Recorded surgery model,91894,surgery_outcome,75129,Known Stage I-IV records; unknown surgery records are excluded during model dropna.
