@@ -1,7 +1,0 @@
-model,finding,summary_value,interpretation_note
-Stage IV presentation,Age 80+ compared with <50,"OR 0.62, 95% CI 0.58 to 0.66",Adjusted odds ratio from logistic regression among known Stage I-IV records.
-Stage IV presentation,Grade IV compared with Grade I,"OR 4.66, 95% CI 3.63 to 5.96",Adjusted odds ratio from logistic regression among known Stage I-IV records.
-Recorded metastatic presentation,Age 80+ compared with <50,"OR 0.58, 95% CI 0.55 to 0.61",Stage group excluded because stage and metastasis are closely related registry constructs.
-Recorded chemotherapy,Stage III compared with Stage I,"OR 52.71, 95% CI 49.43 to 56.21","Outcome is recorded chemotherapy, not confirmed treatment receipt."
-Recorded chemotherapy,Stage IV compared with Stage I,"OR 37.54, 95% CI 35.10 to 40.16","Outcome is recorded chemotherapy, not confirmed treatment receipt."
-Recorded surgery,Stage IV compared with Stage I,"OR 0.06, 95% CI 0.05 to 0.06",Treatment model is descriptive and should not be interpreted as treatment effectiveness.

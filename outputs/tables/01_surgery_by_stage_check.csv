@@ -1,8 +1,0 @@
-stage_group_simplified,No surgery,Surgery performed,Unknown
-Stage 0,0.107,0.889,0.004
-Stage I,0.079,0.92,0.001
-Stage II,0.064,0.936,0.0
-Stage III,0.005,0.995,0.0
-Stage IV,0.575,0.423,0.002
-Unknown/Other,0.587,0.285,0.128
-All,0.232,0.751,0.017

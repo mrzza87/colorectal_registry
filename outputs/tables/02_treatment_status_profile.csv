@@ -1,9 +1,0 @@
-variable,level,n,pct
-Surgery status,Surgery performed,81639,75.06
-Surgery status,No surgery,25236,23.2
-Surgery status,Unknown,1884,1.73
-Radiation status,Radiation recorded,14637,13.46
-Radiation status,None/Unknown,92910,85.43
-Radiation status,Recommended/refused/unknown if administered,1212,1.11
-Chemotherapy status,Chemotherapy recorded,43361,39.87
-Chemotherapy status,No/Unknown,65398,60.13

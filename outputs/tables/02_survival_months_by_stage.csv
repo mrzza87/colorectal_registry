@@ -1,7 +1,0 @@
-stage_group_simplified,n,mean_months,median_months,q1_months,q3_months,min_months,max_months
-Stage 0,2822,44.34,48.0,37.0,58.0,0.0,71.0
-Stage I,22702,45.77,49.0,38.0,60.0,0.0,71.0
-Stage II,22368,43.15,47.0,36.0,58.0,0.0,71.0
-Stage III,23595,42.08,45.0,31.0,57.0,0.0,71.0
-Stage IV,23207,19.72,14.0,3.0,34.0,0.0,71.0
-Unknown/Other,12583,30.09,31.0,5.0,51.0,0.0,71.0
